@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "com.example.hospital.app-debug-43:/xml_backup_rules.xml.flat",
+        "source": "com.example.hospital.app-main-45:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.hospital.app-main-45:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_activity_ubicacion.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/activity_ubicacion.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/drawable_ic_guardar.xml.flat",
+        "source": "com.example.hospital.app-main-45:/drawable/ic_guardar.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_activity_menu.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/activity_menu.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_activity_ver_tablas.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/activity_ver_tablas.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_item_consulta_detalle.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/item_consulta_detalle.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/drawable_bg_header_curvo.xml.flat",
+        "source": "com.example.hospital.app-main-45:/drawable/bg_header_curvo.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_activity_wifi.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/activity_wifi.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/drawable_ic_cruz_medica.xml.flat",
+        "source": "com.example.hospital.app-main-45:/drawable/ic_cruz_medica.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_activity_paciente.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/activity_paciente.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_fragment_consulta.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/fragment_consulta.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.hospital.app-main-45:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_item_tabla.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/item_tabla.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.hospital.app-main-45:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_activity_login.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_activity_ver_pacientes.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/activity_ver_pacientes.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/layout_activity_main.xml.flat",
+        "source": "com.example.hospital.app-main-45:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.hospital.app-debug-43:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.hospital.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]
